@@ -1,52 +1,70 @@
-# 项目名称
-
-> 示例：Solana 任务悬赏平台
+# Solana DeFi AMM + Lending Protocol
 
 ## 💻 项目 Repo
 
-https://github.com/your-username/your-project
-
+https://github.com/truongvknnlthao-gif/solana-defi-amm-lending
 
 ## 📌 项目简介
 
-用 1-2 段话简要描述你的项目是什么，解决了什么问题。
+这是一个基于 Solana 区块链的组合型 DeFi 协议，包含两个核心模块：
 
-**示例：**
-> 这是一个基于 Solana 的去中心化任务悬赏平台。用户可以发布任务并质押代币作为赏金，完成者提交作品后，发布者确认即可自动释放赏金。利用区块链的透明性解决传统平台的信任问题。
+**AMM（自动做市商）：**
+- 支持代币兑换（Swap）
+- 流动性注入/提取
+- LP Token 铸造与赎回
+
+**Lending（借贷协议）：**
+- 存款赚取利息
+- 抵押借款
+- 简化版实现（无清算）
+
+项目解决了 DeFi 用户对去中心化交易和借贷的需求，提供透明、低费用的金融服务。
 
 ## 🛠️ 技术栈
 
-列出主要使用的技术。
-
-**示例：**
-- 智能合约：Rust + Anchor Framework
+- 智能合约：Rust + Anchor Framework 0.32.1
 - 前端：Next.js + TypeScript + Wallet Adapter
-- 工具：Solana CLI, @solana/web3.js
+- 测试：Anchor Test + Solana Test Validator
+- 工具：Solana CLI 4.0.0 (Agave), Rust 1.95.0-nightly
 
 ## 🎬 Demo 演示
 
 ### 演示链接
-- 🎥 视频演示：https://youtube.com/xxx 或 https://bilibili.com/xxx
-- 🌐 在线 Demo(如有)：https://your-project.vercel.app
+- 🎥 视频演示：[YouTube](https://youtu.be/s9E3Z4E9DEU) (1分钟)
+- 🌐 在线 Demo：本地测试网 (localhost:3000)
+
+### 视频内容
+- 首页介绍 (15秒)
+- Swap 功能演示 (15秒)
+- Lending 功能演示 (15秒)
+- GitHub 仓库展示 (10秒)
+
+*注：视频已录制并包含在项目中。提交前请上传到 YouTube/B站 以获得永久链接。*
 
 ### 功能截图
 
-![首页](./images/screenshot1.png)
-![功能演示](./images/screenshot2.png)
+![首页 - 蓝色渐变 Hero 设计](./images/01-homepage.png)
+*首页 - 蓝色渐变 Hero 区域，展示 TVL、APY 等统计数据*
 
+![Swap 页面 - 代币兑换界面](./images/02-swap.png)
+*Swap 页面 - AMM 代币兑换，支持 SOL/USDC 交易对*
+
+![Lending 页面 - 借贷协议界面](./images/03-lending.png)
+*Lending 页面 - 存款/借款功能，实时显示 APY 和额度*
+
+![GitHub 仓库 - 项目代码](./images/04-github.png)
+*GitHub 仓库 - 完整的项目代码和文档*
 
 ## 💡 核心功能
 
-简单列出 3-5 个核心功能。
+1. **AMM Swap**：去中心化代币兑换，使用恒定乘积公式 (K=x*y)
+2. **流动性管理**：添加/移除流动性，获取 LP Token
+3. **Lending Deposit**：存入代币，赚取收益
+4. **Lending Borrow**：抵押存款，借出其他代币
+5. **Wallet 连接**：支持 Solana 钱包适配器
 
-**示例：**
-1. 创建任务并质押赏金
-2. 提交作品
-3. 确认完成自动释放赏金
-4. 取消任务退回代币
+## ✍️ 项目创作者
 
-## ✍️ 项目创作者：
-
-1. 创作者昵称 xxx
-2. 创作者联系方式 xxx
-3. 创作者 Solana USDC 钱包地址 xxx
+1. 创作者昵称：BY
+2. 创作者联系方式：[Telegram @HeyWhiteBY](https://t.me/HeyWhiteBY)
+3. 创作者 Solana USDC 钱包地址：9iL8XQHHQmtWojmFHsMj9cTZtMhSShwrX72TDDTGt9gy
