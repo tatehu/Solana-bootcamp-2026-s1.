@@ -1,18 +1,16 @@
-# 项目名称
-
-> 示例：Solana 任务悬赏平台
+# Fluxor 借贷平台
 
 ## 💻 项目 Repo
 
-https://github.com/your-username/your-project
-
+https://github.com/LixvYang/mrgn-ts
 
 ## 📌 项目简介
 
 用 1-2 段话简要描述你的项目是什么，解决了什么问题。
+Mixin 用户使用 Mixin 即可参与 Solana 的借贷生态
 
 **示例：**
-> 这是一个基于 Solana 的去中心化任务悬赏平台。用户可以发布任务并质押代币作为赏金，完成者提交作品后，发布者确认即可自动释放赏金。利用区块链的透明性解决传统平台的信任问题。
+> 这是一个基于 Solana 的去中心化借贷平台,依赖 Marginfi 合约 让 Mixin用户可以参与Solana 生态
 
 ## 🛠️ 技术栈
 
@@ -26,27 +24,25 @@ https://github.com/your-username/your-project
 ## 🎬 Demo 演示
 
 ### 演示链接
-- 🎥 视频演示：https://youtube.com/xxx 或 https://bilibili.com/xxx
-- 🌐 在线 Demo(如有)：https://your-project.vercel.app
+- 🎥 视频演示：https://www.youtube.com/watch?v=pk4algZiEww&list=LL
+- 🌐 在线 Demo(如有)：https://mrgn-ts-preview-v5.zeabur.app/earn
 
 ### 功能截图
 
-![首页](./images/screenshot1.png)
-![功能演示](./images/screenshot2.png)
+![首页](../images/1.png)
 
 
 ## 💡 核心功能
 
+1. 视频中可以看到 借贷的操作
+
 简单列出 3-5 个核心功能。
 
 **示例：**
-1. 创建任务并质押赏金
-2. 提交作品
-3. 确认完成自动释放赏金
-4. 取消任务退回代币
+1. 将 Mixin 的资金提交到 Solana 借贷生态 Marginfi 中来
 
 ## ✍️ 项目创作者：
 
-1. 创作者昵称 xxx
-2. 创作者联系方式 xxx
-3. 创作者 Solana USDC 钱包地址 xxx
+1. 创作者昵称  lixv
+2. 创作者联系方式 wx: y2690688423
+3. 创作者 Solana USDC 钱包地址 Eyg91Sc3kWr1arHoLgRJEzqVyRncRKzA2tEWNwf62bxr
